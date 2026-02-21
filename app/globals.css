@@ -1,0 +1,90 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+@layer base {
+  :root {
+    --background: 0 0% 99%;
+    --foreground: 0 0% 13%;
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 13%;
+    --primary: 0 0% 13%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 93%;
+    --secondary-foreground: 0 0% 13%;
+    --muted: 0 0% 87%;
+    --muted-foreground: 0 0% 50%;
+    --accent: 200 89% 59%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 93%;
+    --input: 0 0% 93%;
+    --ring: 200 89% 59%;
+    --chart-1: 200 89% 59%;
+    --chart-2: 0 0% 13%;
+    --chart-3: 200 80% 45%;
+    --chart-4: 0 0% 50%;
+    --chart-5: 200 70% 70%;
+    --radius: 0.5rem;
+  }
+  
+  .dark {
+    --background: 0 0% 8%;
+    --foreground: 0 0% 97%;
+    --card: 0 0% 12%;
+    --card-foreground: 0 0% 97%;
+    --popover: 0 0% 8%;
+    --popover-foreground: 0 0% 97%;
+    --primary: 0 0% 97%;
+    --primary-foreground: 0 0% 8%;
+    --secondary: 0 0% 18%;
+    --secondary-foreground: 0 0% 97%;
+    --muted: 0 0% 25%;
+    --muted-foreground: 0 0% 65%;
+    --accent: 200 89% 59%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 200 89% 59%;
+    --chart-1: 200 89% 59%;
+    --chart-2: 0 0% 90%;
+    --chart-3: 200 80% 45%;
+    --chart-4: 0 0% 70%;
+    --chart-5: 200 70% 65%;
+  }
+}
+
+html {
+  color-scheme: light dark;
+}
+
+body {
+  @apply bg-background text-foreground transition-colors duration-300;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+}
+
+/* Smooth transitions for theme switching */
+:root {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.dark {
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
